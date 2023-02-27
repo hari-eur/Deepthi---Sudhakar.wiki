@@ -1,4 +1,4 @@
-Welcome to the Deepthi---Sudhakar wiki!
+
 1.C program to convert lower case string to upper case.
         Input: 44:d4:54:c2:18:cf output: 44:D4:54:C2:18:CF
 
