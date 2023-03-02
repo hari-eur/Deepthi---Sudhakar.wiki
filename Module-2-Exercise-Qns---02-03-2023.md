@@ -7,5 +7,6 @@
          20
    Output:
        Minimum value is: 11
-       Maximum value is: 65  
+       Maximum value is: 65
+
 2.C Program to Find the Sum of Natural Numbers using recursion.
